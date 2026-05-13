@@ -2,7 +2,7 @@
   - Support for other consoles (ok)
   - disable/enable loudpspeaker depending which app is started
   - create welcome and poweroff screen image
-  - 
+  - add drastic
 
 - SMP (launcher)
   - need adaptation for other consoles (removal of fixed screen size, define default theme, create custom theme for each resolution,…)
@@ -17,3 +17,5 @@
 
 - Retroarch
   - overlay support
+  - update needed core
+  - add bennugd/pico8 in the release
