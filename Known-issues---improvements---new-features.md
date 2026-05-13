@@ -12,7 +12,7 @@
   - add grid navigation system view
   - bug when adding first favorite
   - ability to set retroarch settings from launcher per system/rom (like scaling/filter/…)
-  - refactor systems.json to have 1 folder per system
+  - refactor systems.json to have 1 folder per system / verify extensions if more can be added
   - 
 
 - Retroarch
