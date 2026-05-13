@@ -19,6 +19,7 @@
 - Retroarch
   - overlay support
   - update needed core
+  - verify scaling settings if screen is not rotated, especially int scaling only on wide screen
   - add bennugd/pico8 in the release
   - Using 2x Video filter with PCSX-Rearmed core is creating graphical glitches
   - FPS overlay is upscaled with the core output when using Hardware upscaler.
