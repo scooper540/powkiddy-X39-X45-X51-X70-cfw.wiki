@@ -17,6 +17,7 @@
   - 
 
 - Retroarch
+  - change menu/exit button assignèrent 
   - overlay support
   - update needed core
   - verify scaling settings if screen is not rotated, especially int scaling only on wide screen
