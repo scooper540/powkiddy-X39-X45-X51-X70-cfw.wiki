@@ -3,6 +3,7 @@
   - disable/enable loudpspeaker depending which app is started
   - create welcome and poweroff screen image
   - add drastic
+  - add videoplayer
 
 - SMP (launcher)
   - need adaptation for other consoles (removal of fixed screen size, define default theme, create custom theme for each resolution,…)
