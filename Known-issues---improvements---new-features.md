@@ -1,7 +1,7 @@
 - SuperX OS
   - Support for other consoles (ok)
-  - disable/enable loudpspeaker depending which app is started
-  - create welcome and poweroff screen image
+  - ~~disable/enable loudpspeaker depending which app is started~~
+  - create welcome ~~and poweroff~~ screen image
   - add drastic
   - add videoplayer
 
