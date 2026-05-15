@@ -1,7 +1,8 @@
 - SuperX OS
   - Support for other consoles (ok)
   - ~~disable/enable loudpspeaker depending which app is started~~
-  - create welcome ~~and poweroff~~ screen image
+  - ~~create welcome and poweroff screen image~~
+  - ~~migrate to newer GCC toolchain~~
   - add drastic
   - add videoplayer
 
