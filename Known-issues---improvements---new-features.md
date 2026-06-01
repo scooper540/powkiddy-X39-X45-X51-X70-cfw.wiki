@@ -1,32 +1,32 @@
 - SuperX OS
-  - Support for other consoles (ok)
+  - ~~Support for other consoles~~
   - ~~disable/enable loudpspeaker depending which app is started~~
   - ~~create welcome and poweroff screen image~~
   - ~~migrate to newer GCC toolchain~~
-  - add sound
+  - ~~add welcome and shutdown sound~~
   - add drastic
   - add videoplayer
 
 - SMP (launcher)
-  - need adaptation for other consoles (removal of fixed screen size, define default theme, create custom theme for each resolution,…)
-  - localize in other language
+  - ~~need adaptation for other consoles (removal of fixed screen size, define default theme, create custom theme for each resolution,…)~~
+  - ~~localize in other language~~
   - add help screen
   - add search rom screen
   - add grid navigation system view
-  - bug when adding first favorite
+  - ~~bug when adding first favorite~~
   - ability to set retroarch settings from launcher per system/rom (like scaling/filter/…)
-  - refactor systems.json to have 1 folder per system / verify extensions if more can be added
+  - ~~refactor systems.json to have 1 folder per system / verify extensions if more can be added~~
   - display progress when creating rom list
 
 - Retroarch
   - change menu/exit button assignèrent 
   - overlay support
-  - update needed core
+  - ~~update needed core~~
   - ~~verify scaling settings if screen is not rotated, especially int scaling only on wide screen~~
-  - add bennugd/pico8 in the release
+  - ~~add bennugd/pico8 in the release~~
   - Using 2x Video filter with PCSX-Rearmed core is creating graphical glitches
   - FPS overlay is upscaled with the core output when using Hardware upscaler.
     - You can disable the overlay in RetroArch Settings->On-Screen Display->On-Screen Notifications->Notification Visibility-> Enable Menu-only notifications
     - ~~If you open at least once the Menu, FPS will stay but won't be updated (known issue)~~
-  - FPS counter is flickering in Software Nearest mode
+  - ~~FPS counter is flickering in Software Nearest mode~~
   - ~~DOSBOX Pure screen inverted in Software Nearest mode~~
