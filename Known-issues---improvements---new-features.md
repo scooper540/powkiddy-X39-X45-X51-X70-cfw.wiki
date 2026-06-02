@@ -12,6 +12,7 @@
   - ~~localize in other language~~
   - add help screen
   - autorun
+  - folder view
   - add search rom screen
   - add grid navigation system view
   - ~~bug when adding first favorite~~
