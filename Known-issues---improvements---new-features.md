@@ -11,6 +11,7 @@
   - ~~need adaptation for other consoles (removal of fixed screen size, define default theme, create custom theme for each resolution,…)~~
   - ~~localize in other language~~
   - add help screen
+  - autorun
   - add search rom screen
   - add grid navigation system view
   - ~~bug when adding first favorite~~
@@ -20,6 +21,7 @@
 
 - Retroarch
   - change menu/exit button assignèrent 
+  - add all vice cores
   - overlay support
   - ~~update needed core~~
   - ~~verify scaling settings if screen is not rotated, especially int scaling only on wide screen~~
