@@ -1,0 +1,1 @@
+Refer to SMP Wiki: https://github.com/scooper540/simplermenu_plus/wiki/
