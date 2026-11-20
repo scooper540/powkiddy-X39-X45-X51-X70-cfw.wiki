@@ -6,6 +6,7 @@
   - ~~add welcome and shutdown sound~~
   - add drastic
   - add videoplayer
+  - add loading screen if charger is plugged in
 
 - SMP (launcher)
   - ~~need adaptation for other consoles (removal of fixed screen size, define default theme, create custom theme for each resolution,…)~~
@@ -21,9 +22,11 @@
   - ~~display progress when creating rom list~~
 
 - Retroarch
-  - change menu/exit button assignèrent 
+  - change menu/exit button assignement
   - add all vice cores
   - overlay support
+  - change setting for button override working
+  - add Amiga support for file format
   - ~~update needed core~~
   - ~~verify scaling settings if screen is not rotated, especially int scaling only on wide screen~~
   - ~~add bennugd/pico8 in the release~~
