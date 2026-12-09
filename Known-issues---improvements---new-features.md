@@ -4,20 +4,20 @@
   - ~~create welcome and poweroff screen image~~
   - ~~migrate to newer GCC toolchain~~
   - ~~add welcome and shutdown sound~~
-  - add drastic
+  - ~~add drastic~~
   - add videoplayer
-  - add loading screen if charger is plugged in
+  - ~~add loading screen if charger is plugged in~~
 
 - SMP (launcher)
   - ~~need adaptation for other consoles (removal of fixed screen size, define default theme, create custom theme for each resolution,…)~~
   - ~~localize in other language~~
-  - add help screen
-  - autorun
-  - folder view
-  - add search rom screen
-  - add grid navigation system view
+  - ~~add help screen~~
+  - ~~autorun~~
+  - ~~folder view~~
+  - ~~add search rom screen~~
+  - ~~add grid navigation system view~~
   - ~~bug when adding first favorite~~
-  - ability to set retroarch settings from launcher per system/rom (like scaling/filter/…)
+  - ~~ability to set retroarch settings from launcher per system/rom (like scaling/filter/…)~~
   - ~~refactor systems.json to have 1 folder per system / verify extensions if more can be added~~
   - ~~display progress when creating rom list~~
 
@@ -25,8 +25,8 @@
   - change menu/exit button assignement
   - add all vice cores
   - overlay support
-  - change setting for button override working
-  - add Amiga support for file format
+  - ~~change setting for button override working~~
+  - ~~add Amiga support for file format capsimg.so~~
   - ~~update needed core~~
   - ~~verify scaling settings if screen is not rotated, especially int scaling only on wide screen~~
   - ~~add bennugd/pico8 in the release~~
